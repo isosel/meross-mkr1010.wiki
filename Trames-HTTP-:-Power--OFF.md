@@ -3,15 +3,10 @@ Local request:
 Request headers:
 
 Connection:close
-
 Content-Type:application/json; charset=UTF-8
-
 Content-Length:308
-
 Host:192.168.1.192
-
 Accept-Encoding:gzip
-
 User-Agent:okhttp/3.6.0
 
 
