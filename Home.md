@@ -4,11 +4,11 @@
 
 Ci-dessous les liens importants:
 
-♦ [#1 Présentation du projet](https://github.com/isosel/arduino-meross/wiki/Pr%C3%A9sentation-du-Projet)
+♦ [#1 Présentation du projet](https://github.com/isosel/meross-mkr1010/wiki/Pr%C3%A9sentation-du-Projet)
 
-♦ [#2 Découvertes et avancements](https://github.com/isosel/arduino-meross/wiki/%232-D%C3%A9couvertes-et-avancements)
+♦ [#2 Découvertes et avancements](https://github.com/isosel/meross-mkr1010/wiki/%232-D%C3%A9couvertes-et-avancements)
 
-♦ [#3 Appairer la prise connecté](https://github.com/isosel/arduino-meross/wiki/Comment-appairer-la-Smart-Wi-Fi-Plug-MSS210)
+♦ [#3 Appairer la prise connecté](https://github.com/isosel/meross-mkr1010/wiki/Comment-appairer-la-Smart-Wi-Fi-Plug-MSS210)
 
 -------------------------------------------------------------------------
 
