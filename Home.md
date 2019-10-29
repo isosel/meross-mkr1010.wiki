@@ -9,6 +9,7 @@ Ci-dessous les liens importants:
 ♦ [#2 Découvertes et avancements](https://github.com/isosel/meross-mkr1010/wiki/%232-D%C3%A9couvertes-et-avancements)
 
 ♦ [#3 Appairer la prise connecté](https://github.com/isosel/meross-mkr1010/wiki/%233-Comment-appairer-la-Smart-Wi-Fi-Plug-MSS210)
+
 ♦ [#4 Configuration de Postman](https://github.com/isosel/meross-mkr1010/wiki/%234-Postman-configuration)
 
 -------------------------------------------------------------------------
