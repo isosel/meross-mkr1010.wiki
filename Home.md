@@ -17,3 +17,5 @@ Ci-dessous les liens importants:
 ♥ [Lien vers le projet Quiet Cook de Régis Leruste](https://github.com/AIREL46/SCAO/wiki)
 
 ♥ [Liens vers un projet similaire de Alberto Geniola](https://github.com/albertogeniola/MerossIot)
+
+♥ Merci à Iliass pour son aide ♫
