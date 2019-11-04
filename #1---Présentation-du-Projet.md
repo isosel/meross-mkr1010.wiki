@@ -9,7 +9,8 @@ Contrôler une prise murale connecté avec une carte Arduino.
     ♦ Un smartphone avec l'application Meross
     ♦ Un ordinateur avec un émulateur Android (BlueStacks) pour installer Meross et WireShark
 
-# **Résumé des avancements** 
+# **Résumé des avancements**
+ 
 _(MAJ 21/10/2019:)_
 A l'aide de WireShark, j'ai réussi à capturer des trames envoyées depuis l'application Meross, sous l'émulateur BlueStacks, vers internet, sous le protocole HTTP.
 
