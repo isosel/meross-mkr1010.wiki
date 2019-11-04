@@ -1,6 +1,6 @@
 # Bienvenue sur le wiki !
 
-/!\ Ce projet à pour objectif de répondre au besoin de Régis Leruste dans son projet Quiet Cook /!\
+Ce projet à pour objectif de répondre au besoin de Régis Leruste dans son projet Quiet Cook.
 
 Ci-dessous les liens importants:
 
