@@ -25,3 +25,5 @@ https://github.com/isosel/arduino-meross/wiki/Trame-HTTP-:-Power-ON
 En utilisant le logiciel Postman, on peut contrôler à distance la Smart Plug: https://github.com/isosel/arduino-meross/wiki/%234-Postman-configuration
 
 29/10/2019 - Les requêtes HTTP configurées sur la carte arduino ne fonctionnent toujours pas actuellement.
+
+04/11/2019 - Impossible de créer une requête propre actuellement.
