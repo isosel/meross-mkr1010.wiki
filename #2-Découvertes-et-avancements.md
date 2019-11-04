@@ -26,4 +26,7 @@ En utilisant le logiciel Postman, on peut contrôler à distance la Smart Plug: 
 
 29/10/2019 - Les requêtes HTTP configurées sur la carte arduino ne fonctionnent toujours pas actuellement.
 
-04/11/2019 - Impossible de créer une requête propre actuellement.
+04/11/2019 - Impossible de créer une requête propre actuellement avec la cartr MKR Wifi 1010.
+Cette vidéo: https://www.youtube.com/watch?v=32VcKyI0dio présente un code similaire, une requête de type POST qui a l'air de fonctionner mais qui ne fonctionne pas du tout dans mon cas.
+
+idem ici avec la library "HttpClient". https://create.arduino.cc/projecthub/labsud/send-a-message-on-discord-f216e0
