@@ -4,13 +4,13 @@ Ce projet à pour objectif de répondre au besoin de Régis Leruste dans son pro
 
 Ci-dessous les liens importants:
 
-[- 1 Présentation du Projet](https://github.com/isosel/meross-mkr1010/wiki/%231---Pr%C3%A9sentation-du-Projet)
+[#1 Présentation du Projet](https://github.com/isosel/meross-mkr1010/wiki/%231---Pr%C3%A9sentation-du-Projet)
 
-[- 2 Découvertes et avancements](https://github.com/isosel/meross-mkr1010/wiki/%232-D%C3%A9couvertes-et-avancements)
+[#2 Découvertes et avancements](https://github.com/isosel/meross-mkr1010/wiki/%232-D%C3%A9couvertes-et-avancements)
 
-[- 3 Appairer la prise connecté](https://github.com/isosel/meross-mkr1010/wiki/%233-Comment-appairer-la-Smart-Wi-Fi-Plug-MSS210)
+[#3 Appairer la prise connecté](https://github.com/isosel/meross-mkr1010/wiki/%233-Comment-appairer-la-Smart-Wi-Fi-Plug-MSS210)
 
-[- 4 Configuration de Postman](https://github.com/isosel/meross-mkr1010/wiki/%234-Postman-configuration)
+[#4 Configuration de Postman](https://github.com/isosel/meross-mkr1010/wiki/%234-Postman-configuration)
 
 -------------------------------------------------------------------------
 
