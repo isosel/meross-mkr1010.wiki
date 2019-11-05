@@ -18,4 +18,4 @@ Ci-dessous les liens importants:
 
 [- Liens vers un projet similaire de Alberto Geniola](https://github.com/albertogeniola/MerossIot)
 
-Merci à Iliass pour son aide et sa participation au projet !
+Merci à Iliass Fafili (Ilishu) pour son aide et sa participation au projet !
