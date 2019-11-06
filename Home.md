@@ -1,21 +1,21 @@
-# Bienvenue sur le wiki !
+# Welcom to the meross-mkr1010 wiki !
 
-Ce projet à pour objectif de répondre au besoin de Régis Leruste dans son projet Quiet Cook.
+This project aims to meet the needs of Régis Leruste in his project "Quiet Cook".
 
-Ci-dessous les liens importants:
+Important links below : 
 
-[#1 Présentation du Projet](https://github.com/isosel/meross-mkr1010/wiki/%231---Pr%C3%A9sentation-du-Projet)
+[#1 Introduction to the project](https://github.com/isosel/meross-mkr1010/wiki/%231---Pr%C3%A9sentation-du-Projet)
 
-[#2 Découvertes et avancements](https://github.com/isosel/meross-mkr1010/wiki/%232-D%C3%A9couvertes-et-avancements)
+[#2 Breakthroughs and advancements](https://github.com/isosel/meross-mkr1010/wiki/%232-D%C3%A9couvertes-et-avancements)
 
-[#3 Appairer la prise connecté](https://github.com/isosel/meross-mkr1010/wiki/%233-Comment-appairer-la-Smart-Wi-Fi-Plug-MSS210)
+[#3 How to pair the Smart Plug MSS210 to the application](https://github.com/isosel/meross-mkr1010/wiki/%233-Comment-appairer-la-Smart-Wi-Fi-Plug-MSS210)
 
-[#4 Configuration de Postman](https://github.com/isosel/meross-mkr1010/wiki/%234-Postman-configuration)
+[#4 Postman Configuration](https://github.com/isosel/meross-mkr1010/wiki/%234-Postman-configuration)
 
 -------------------------------------------------------------------------
 
-[- Lien vers le projet Quiet Cook de Régis Leruste](https://github.com/AIREL46/SCAO/wiki)
+[- Quiet Cook project by **Régis Leruste**](https://github.com/AIREL46/SCAO/wiki)
 
-[- Liens vers un projet similaire de Alberto Geniola](https://github.com/albertogeniola/MerossIot)
+[- Similar project by **Alberto Geniola**](https://github.com/albertogeniola/MerossIot)
 
-Merci à Iliass Nafili (Ilishu) pour son aide et sa participation au projet ♥♥♥ !
+A BIG UP to **Iliass Nafili** (Ilishu) for his help in understanding HTTP protocol and node servers ♥♥♥ 
