@@ -18,4 +18,4 @@ Important links below :
 
 [- Similar project by **Alberto Geniola**](https://github.com/albertogeniola/MerossIot)
 
-A BIG UP & THANKS to **Iliass Nafili** (Ilishu) for his help in understanding HTTP protocol and node servers ♥♥♥ 
+A BIG THANKS to **Iliass Nafili** (Ilishu) for his help in understanding HTTP protocol and node servers ♥♥♥ 
