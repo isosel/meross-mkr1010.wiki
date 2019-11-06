@@ -33,7 +33,7 @@ Once it's done, you should have this :
 
 Just below, you have a detailed description of the request. Right click on "Hypertext Transfer Protocol" -> "Copy" -> "Printable Text" and past it within a .txt document. Press the carriage return key (enter or ⏎ or ↵). Go back to Wireshark and Right click on "Javascript Object Notation: application/json" -> "Copy" -> "Printable text" and past it below what you copied before. Now you should have something like this: 
 
-### **HTTP Request**
+### **HTTP Request sent from the application**
     ♦ POST /config HTTP/1.1↵
     ♦ Connection: close↵
     ♦ Content-Type: application/json; charset=UTF-8↵
@@ -44,3 +44,11 @@ Just below, you have a detailed description of the request. Right click on "Hype
     ♦ ↵
     ♦ {"header":{"from":"/app/339299-e1853779db9fc7866cf6dfe0b697b0b8/subscribe","messageId":"f324e87dd731bb4ff9ba6d0c7313b999","method":"SET","namespace":"Appliance.Control.ToggleX","payloadVersion":1,"sign":"33a4144f81a4100a1f2372eb861e3506","timestamp":1573045498},"payload":{"togglex":{"channel":0,"onoff":0}}}
 
+In a String format, you have to replace ↵ by \r\n
+
+### **HTTP Request you can send from your Arduino MKR Wifi 1010 to switch the MSS210 ON**
+    ♦ POST /config HTTP/1.1\r\n
+    ♦ Connection: close\r\n
+    ♦ Content-Type: application/json\r\n
+    ♦ Content-Length: 308\r\n
+    ♦ {"header":{"from":"/app/339299-e1853779db9fc7866cf6dfe0b697b0b8/subscribe","messageId":"f324e87dd731bb4ff9ba6d0c7313b999","method":"SET","namespace":"Appliance.Control.ToggleX","payloadVersion":1,"sign":"33a4144f81a4100a1f2372eb861e3506","timestamp":1573045498},"payload":{"togglex":{"channel":0,"onoff":1}}}
