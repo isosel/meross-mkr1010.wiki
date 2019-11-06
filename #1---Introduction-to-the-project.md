@@ -67,11 +67,14 @@ In a String format, you have to replace ↵ by \r\n
         Serial.println("Connection failed !");
 
 ### 6th step :
-[](https://zupimages.net/up/19/45/vlcz.png)
+Make this montage: pin A1 for OFF and pin A2 for ON
+![](https://zupimages.net/up/19/45/vlcz.png)
 
-Install the Arduino software (IDE) and download all libraries we need : tools -> manage libraries and find WiFiNINA and SPI libraries then click on "install". Once this is done, copy/past the code : https://github.com/isosel/meross-mkr1010/blob/master/code.ino and 
+### 7th step :
+Install the Arduino software (IDE) and download all libraries we need : tools -> manage libraries and find WiFiNINA and SPI libraries then click on "install". Once this is done, copy the code from here: https://github.com/isosel/meross-mkr1010/blob/master/code.ino and past it within your sketch, modifies SSID and password of your wifi acess point and serverMSS210 which is something like 192.168.x.xxx, portMSS210 is 80, then click on the upload arrow.
 
+### 8th step :
+Wait for the Arduino connects to the wifi access point, about 20 sec. Then you can press the push button you want in order to switch your Smart Plug MSS210 ON  or OFF;
 
-
-
-copy/past the code https://github.com/isosel/meross-mkr1010/blob/master/code.ino
+### 9th step :
+You have finished. If you have some questions, you're free to post an Issue.
