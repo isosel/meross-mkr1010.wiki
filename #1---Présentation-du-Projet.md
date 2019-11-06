@@ -33,6 +33,15 @@ Once it's done, you should have this :
 
 Just below, you have a detailed description of the request. Right click on "Hypertext Transfer Protocol" -> "Copy" -> "Printable Text" and past it within a .txt document. Press the carriage return key (enter or ⏎ or ↵). Go back to Wireshark and Right click on "Javascript Object Notation: application/json" -> "Copy" -> "Printable text" and past it below what you copied before. Now you should have something like this: 
 
+# **HTTP Request**
+    ♦ Microcontroller **MKR Wifi 1010** from Arduino
+    ♦ Electrical outlet: "Smart Wi-Fi Plug" MSS210-EU/FR/UK/US from Meross
+    ♦ A wifi connection, access point
+    ♦ A smartphone (android/apple) with Meross application
+    ♦ A computer with an Android emulator (BlueStacks) in order to install Meross and WireShark
+    ♦ Some electrical component : 4 resistors 10k ohms and 2 push buttons
+
+
 The HTTP request:
 *     POST /config HTTP/1.1↵
 *     Connection: close↵
