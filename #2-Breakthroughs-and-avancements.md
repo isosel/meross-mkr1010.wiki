@@ -1,1 +1,2 @@
-This project aims to remotely control a connected device through HTTP protocol. This device is a Smart outlet Plug, the MSS210 supplied by the manufacturer Meross [https://www.meross.com](https://www.meross.com).
+### Introduction
+This project aims to remotely control a connected device through HTTP protocol with an Arduino microcontroller the MKR Wifi 1010 [click here for more details](https://create.arduino.cc/projecthub/products/arduino-mkr-wifi-1010?f=1). This device is a Smart outlet Plug, the MSS210 supplied by the manufacturer Meross [https://www.meross.com](https://www.meross.com).
