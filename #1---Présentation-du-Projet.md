@@ -30,19 +30,20 @@ Once it's done, you should have this :
 https://zupimages.net/up/19/45/b2za.png
 Just below, you have a detailed description of the request. Right click on "Hypertext Transfer Protocol" -> "Copy" -> "Printable Text" and past it within a .txt document. Press the carriage return key (enter or ⏎ or ↵). Go back to Wireshark and Right click on "Javascript Object Notation: application/json" -> "Copy" -> "Printable text" and past it below what you copied before. Now you should have something like this: 
 
-POST /config HTTP/1.1
+POST /config HTTP/1.1↵
 
-Connection: close
+Connection: close↵
 
-Content-Type: application/json; charset=UTF-8
+Content-Type: application/json; charset=UTF-8↵
 
-Content-Length: 308
+Content-Length: 308↵
 
-Host: 192.168.1.183
+Host: 192.168.1.183↵
 
-Accept-Encoding: gzip
+Accept-Encoding: gzip↵
 
-User-Agent: okhttp/3.6.0
+User-Agent: okhttp/3.6.0↵
 
+↵
 
 {"header":{"from":"/app/339299-e1853779db9fc7866cf6dfe0b697b0b8/subscribe","messageId":"f324e87dd731bb4ff9ba6d0c7313b999","method":"SET","namespace":"Appliance.Control.ToggleX","payloadVersion":1,"sign":"33a4144f81a4100a1f2372eb861e3506","timestamp":1573045498},"payload":{"togglex":{"channel":0,"onoff":0}}}
