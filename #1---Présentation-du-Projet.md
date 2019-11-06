@@ -1,6 +1,7 @@
 # **Objectifs**
-Contrôler une prise murale connecté avec une carte Arduino.
-![](https://zupimages.net/up/19/43/pv6l.png)
+Contrôler la prise murale Smart Wifi Plug MSS210 de chez Meross avec la carte électronique MKR Wifi 1010 de chez Arduino.
+
+![](https://zupimages.net/up/19/45/uclf.png)
 
 # **Liste du matériel**
     ♦ Une carte Arduino MKR Wifi 1010
