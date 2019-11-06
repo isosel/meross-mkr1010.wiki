@@ -4,11 +4,11 @@ This project aims to meet the needs of **Régis Leruste** in his project "**Quie
 
 Important links below : 
 
-[#1 Introduction to the project](https://github.com/isosel/meross-mkr1010/wiki/%231---Pr%C3%A9sentation-du-Projet)
+[#1 Introduction to the project](https://github.com/isosel/meross-mkr1010/wiki/%231---Introduction-to-the-project)
 
-[#2 Breakthroughs and advancements](https://github.com/isosel/meross-mkr1010/wiki/%232-D%C3%A9couvertes-et-avancements)
+[#2 Breakthroughs and advancements](https://github.com/isosel/meross-mkr1010/wiki/%232-Breakthroughs-and-avancements)
 
-[#3 How to pair the Smart Plug MSS210 to the application](https://github.com/isosel/meross-mkr1010/wiki/%233-Comment-appairer-la-Smart-Wi-Fi-Plug-MSS210)
+[#3 How to pair the Smart Plug MSS210 with the application](https://github.com/isosel/meross-mkr1010/wiki/%233-How-to-pair-the-Smart-Plug-MSS210-with-the-application)
 
 [#4 Postman Configuration](https://github.com/isosel/meross-mkr1010/wiki/%234-Postman-configuration)
 
