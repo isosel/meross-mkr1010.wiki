@@ -12,7 +12,7 @@ Control Smart Wifi Plug MSS210 from the manufacturer Meross with the board MKR W
     ♦ Some electrical component : 4 resistors 10k ohms and 2 push buttons
 
 
-# **Main step**
+# **Main steps**
 ### 1st step : 
 Get all stuff described above and plug the outlet within a wall electrical plug. The ligh will flash green/orange.
 
@@ -32,6 +32,7 @@ Once it's done, you should have this :
 
 Just below, you have a detailed description of the request. Right click on "Hypertext Transfer Protocol" -> "Copy" -> "Printable Text" and past it within a .txt document. Press the carriage return key (enter or ⏎ or ↵). Go back to Wireshark and Right click on "Javascript Object Notation: application/json" -> "Copy" -> "Printable text" and past it below what you copied before. Now you should have something like this: 
 
+The HTTP request:
    ♦ POST /config HTTP/1.1↵
    ♦ Connection: close↵
    ♦ Content-Type: application/json; charset=UTF-8↵
