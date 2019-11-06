@@ -4,6 +4,7 @@ Control Smart Wifi Plug MSS210 from the manufacturer Meross with the board MKR W
 ![](https://zupimages.net/up/19/45/uclf.png)
 
 # **Bill of materials**
+
     ♦ Microcontroller **MKR Wifi 1010** from Arduino
     ♦ Electrical outlet: "Smart Wi-Fi Plug" MSS210-EU/FR/UK/US from Meross
     ♦ A wifi connection, access point
