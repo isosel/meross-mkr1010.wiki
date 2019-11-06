@@ -65,3 +65,13 @@ In a String format, you have to replace ↵ by \r\n
      }
      else
         Serial.println("Connection failed !");
+
+### 6th step :
+[](https://zupimages.net/up/19/45/vlcz.png)
+
+Install the Arduino software (IDE) and download all libraries we need : tools -> manage libraries and find WiFiNINA and SPI libraries then click on "install". Once this is done, copy/past the code : https://github.com/isosel/meross-mkr1010/blob/master/code.ino and 
+
+
+
+
+copy/past the code https://github.com/isosel/meross-mkr1010/blob/master/code.ino
