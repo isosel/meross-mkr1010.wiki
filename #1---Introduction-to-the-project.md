@@ -48,7 +48,9 @@ In a String format, you have to replace ↵ by \r\n
 
 ### **HTTP Request example : **
      #include <WiFiNINA.h>
+     #include <SPI.h>
      WiFiClient myClient;
+     [...] // void setup/loop etc.
      if (myClient.connect(serverMSS210, portMSS210))
      {
         myClient.print(String("POST ") + "/config" + " HTTP/1.1\r\n" +
@@ -57,3 +59,9 @@ In a String format, you have to replace ↵ by \r\n
         "Content-Length: 308\r\n" +
         "\r\n" +
         "{\"header\":{\"from\":\"/app/339299-e1853779db9fc7866cf6dfe0b697b0b8/subscribe\",\"messageId\":\"f324e87dd731bb4ff9ba6d0c7313b999\",\"method\":\"SET\",\"namespace\":\"Appliance.Control.ToggleX\",\"payloadVersion\":1,\"sign\":\"33a4144f81a4100a1f2372eb861e3506\",\"timestamp\":1573045498},\"payload\":{\"togglex\":{\"channel\":0,\"onoff\":1}}}");
+        while(myClient.available()==0);//wait until data reception  but you can add a counter and use break; after 5 secondes
+        while(myClient.available())
+          Serial.write(myClient.read());
+     }
+     else
+        Serial.println("Connection failed !");
