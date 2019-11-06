@@ -1,16 +1,16 @@
 ### # 1
-Installer l'application disponible sur l'Apple Store ou le Play Store et lancer la.
+Install and launch the Meross application available on the play store or apple store.
 ### # 2
-En haut à droite de l'écran, cliquez sur le +
+At the top right of the screen, click on the +
 ### # 3
-Cliquez sur "smart plug", le 1er de la liste correspondant au modèle MSS210
+Click on "smart plug", the 1st one which corresponds to the MSS210 model
 ### # 4
-Connectez votre smartphone au point d'accès Wifi Meross puis cliquez sur "suivant" deux fois de suite puis attendez que la prise soit appairé avec l'application et votre compte Meross. 
+Connect your smartphone to the meross access point and click on "next" two times and wait until the Smart Plug MSS210 pairs with the meross application.
 ### # 5
-Donnez un nom à votre appareil puis cliquez sur "suivant"
+Choose a name for your device and click on "next"
 ### # 6
-Choisissez une image puis cliquez sur "suivant"
+Choose a picture and click on "next"
 ### # 7
-Maintenant choisissez un point d'accès wifi et tapez le mot de passe associé puis cliquez sur "suivant"
+Now choose a wifi access point, enter its associated password and click on "next"
 ### # 8
-Maintenant, quand vous ouvrez l'application, vous pouvez allumer ou éteindre la prise connecté en cliquant sur l'icone
+Now when you launch the application, you can click on the icon and turn the Smart Plug MSS210 on or off.
