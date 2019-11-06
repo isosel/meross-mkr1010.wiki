@@ -1,6 +1,6 @@
 # Welcom to the meross-mkr1010 wiki !
 
-This project aims to meet the needs of Régis Leruste in his project "Quiet Cook".
+This project aims to meet the needs of **Régis Leruste** in his project "**Quiet Cook**".
 
 Important links below : 
 
