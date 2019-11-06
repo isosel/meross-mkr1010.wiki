@@ -46,10 +46,14 @@ Just below, you have a detailed description of the request. Right click on "Hype
 
 In a String format, you have to replace ↵ by \r\n
 
-### **HTTP Request you can send from your Arduino MKR Wifi 1010 to switch the MSS210 ON**
-     POST /config HTTP/1.1\r\n
-     Connection: close\r\n
-     Content-Type: application/json\r\n
-     Content-Length: 308\r\n
-      \r\n
-     {"header":{"from":"/app/339299-e1853779db9fc7866cf6dfe0b697b0b8/subscribe","messageId":"f324e87dd731bb4ff9ba6d0c7313b999","method":"SET","namespace":"Appliance.Control.ToggleX","payloadVersion":1,"sign":"33a4144f81a4100a1f2372eb861e3506","timestamp":1573045498},"payload":{"togglex":{"channel":0,"onoff":1}}}
+### **HTTP Request example : **
+     #include <WiFiNINA.h>
+     WiFiClient myClient;
+     if (myClient.connect(serverMSS210, portMSS210))
+     {
+        myClient.print(String("POST ") + "/config" + " HTTP/1.1\r\n" +
+        "Connection: close\r\n" +
+        "Content-Type: application/json\r\n" +
+        "Content-Length: 308\r\n" +
+        "\r\n" +
+        "{\"header\":{\"from\":\"/app/339299-e1853779db9fc7866cf6dfe0b697b0b8/subscribe\",\"messageId\":\"f324e87dd731bb4ff9ba6d0c7313b999\",\"method\":\"SET\",\"namespace\":\"Appliance.Control.ToggleX\",\"payloadVersion\":1,\"sign\":\"33a4144f81a4100a1f2372eb861e3506\",\"timestamp\":1573045498},\"payload\":{\"togglex\":{\"channel\":0,\"onoff\":1}}}");
