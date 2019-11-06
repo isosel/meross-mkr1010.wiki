@@ -32,3 +32,5 @@ Cette vidéo: https://www.youtube.com/watch?v=32VcKyI0dio présente un code simi
 idem ici avec la library "HttpClient". https://create.arduino.cc/projecthub/labsud/send-a-message-on-discord-f216e0
 
 05/11/2019 - La librairie ArduinoHttpClient.h ne fonctionne pas pour Meross: Elle sépare la requête HTTP en deux trame TCP: une 1ère de quelques octets contenant la chaîne de caractère "POST" et la 2nd contenant tout le reste de la requête. (voir la fonction request2() dans le code source de mon code) Ce qui peut pour certain module ou serveurs être correctement interprété mais ce n'est pas le cas pour Meross. Je continue mes recherches.
+
+05/11/2019 - Tout fonctionne. voir le code
