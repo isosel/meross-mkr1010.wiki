@@ -2,13 +2,13 @@ Requête HTTP:
 
 Request headers:
 
-     Connection: close\r\n
-     Content-Type: application/json; charset=UTF-8\r\n
-     Content-Length: 308\r\n
-     Host: 192.168.1.192\r\n
-     Accept-Encoding: gzip\r\n
-     User-Agent: isosel\r\n
-     \r\n
+     "Connection: close\r\n" +
+     "Content-Type: application/json; charset=UTF-8\r\n" +
+     "Content-Length: 308\r\n" +
+     "Host: 192.168.1.192\r\n" +
+     "Accept-Encoding: gzip\r\n" +
+     "User-Agent: isosel\r\n" +
+     "\r\n"
 
 
 Request body:
