@@ -1,1 +1,1 @@
-This project aims to remotely control a connected device through HTTP protocol. This device is a Smart outlet Plug, the MSS210 supplied by the manufacturer Meross [](https://www.meross.com).
+This project aims to remotely control a connected device through HTTP protocol. This device is a Smart outlet Plug, the MSS210 supplied by the manufacturer Meross [https://www.meross.com](https://www.meross.com).
