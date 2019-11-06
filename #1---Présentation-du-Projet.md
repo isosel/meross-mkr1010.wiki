@@ -1,5 +1,5 @@
 # **Objectivs**
-Control Smart Wifi Plug MSS210 from the manufacturer Meross with the board MKR Wifi 1010 from Arduino.
+Control over HTTP protocol the Smart Wifi Plug MSS210 from the manufacturer Meross with the board MKR Wifi 1010 from Arduino.
 
 ![](https://zupimages.net/up/19/45/uclf.png)
 
