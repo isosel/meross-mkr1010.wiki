@@ -21,10 +21,10 @@ Get all stuff described above and plug the outlet within a wall electrical plug.
 Install the Meross application on your smartphone (play store or apple store). Create an account (mail + psw) then pairs your account with the smart plug. Follow steps here : 
 
 ### 3rd step : 
-Install an emulator like Bluestack and Wireshark on your computer. The Smart Plug MSS210 and your computer have to be connected to the same access point. Once it's done, install and launch the Meross application to your emulator and Wireshark in parallel. Make sure that Meross application can turns the Smart Plug MSS210 on/off and that Wireshark is configured to monitor HTTP requests, going out from your computer.
+Install an android emulator like Bluestack in order to install the application Meross. Install the software Wireshark on your computer in order to monitor the traffic on your network. The Smart Plug MSS210 and also your computer both have to be connected to the same access point in order to exchange data over the wifi. Once it's done, install and launch the Meross application to your emulator and launch Wireshark in parallel. Make sure that Meross application can turns the Smart Plug MSS210 on/off.
 
 ### 4th step :
-Launch Wireshark and click on Wifi to start a record. It will display the traffic going in/out of your computer. Now launch Meross on your computer, try to flash the Smart Plug MSS210 with it and pay attention to the Wireshark window. If you don't see HTTP green request appearing on Wireshark, try to close/open the Meross application and unplug/replug your Samrt Plug MSS210 then repeat the process until you find two HTTP request with some TCP frames around. You can use a HTTP filter on Wireshark to display only HTTP requests.
+Once Wireshark is launched, click on Wifi to start a record. It will display the traffic going in/out of your computer. Now launch Meross on your computer, try to flash the Smart Plug MSS210 with it and pay attention to the Wireshark window. If you don't see HTTP green request appearing on Wireshark, try to close/open the Meross application and unplug/replug your Samrt Plug MSS210 then repeat the process until you find two HTTP request with some TCP frames around. You can use a HTTP filter on Wireshark to display only HTTP requests. 
 
 ### 5th step : 
 Once it's done, you should have this : 
