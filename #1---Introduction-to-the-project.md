@@ -70,6 +70,8 @@ In a String format, you have to replace ↵ by \r\n
 
 ### 6th step :
 Make this montage but you have to replace respectively the pins A1 and A2 (on the Arduino UNO) by 0 and 1 (on the Arduino MKR Wifi 1010).
+       pinMode(0,INPUT);
+       pinMode(1, INPUT);
 ![](https://zupimages.net/up/19/45/vlcz.png)
 ![](https://zupimages.net/up/19/45/5rld.png)
 
