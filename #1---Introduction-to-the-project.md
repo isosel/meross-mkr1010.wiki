@@ -31,7 +31,9 @@ Once it's done, you should have this :
 
 ![](https://zupimages.net/up/19/45/b2za.png)
 
-Just below, you have a detailed description of the request. Right click on "Hypertext Transfer Protocol" -> "Copy" -> "Printable Text" and past it within a .txt document. Press the carriage return key (enter or ⏎ or ↵). Go back to Wireshark and Right click on "Javascript Object Notation: application/json" -> "Copy" -> "Printable text" and past it below what you copied before. Now you should have something like this: 
+Click on the 1st HTTP request, this is the request sent to the Smart Plug. The 2nd one is the response, we don't need it.
+
+At the bottom of the Wireshark window, you have a detailed description of the request. Right click on "Hypertext Transfer Protocol" -> "Copy" -> "Printable Text" and past it within a .txt document. Press the carriage return key (enter or ⏎ or ↵). Go back to Wireshark and Right click on "Javascript Object Notation: application/json" -> "Copy" -> "Printable text" and past it below what you copied before. Now you should have something like this: 
 
 ### **HTTP Request sent from the application**
     ♦ POST /config HTTP/1.1↵
