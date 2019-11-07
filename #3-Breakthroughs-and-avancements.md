@@ -12,7 +12,8 @@ Below, the stringified format :
 
 The source code is here : https://github.com/isosel/meross-mkr1010/blob/master/code.ino
 
-
+### WiFi.lowPowerMode();
+This consists on activating the low power mode just after initializing wifi connection and keeping it at this state until a data transmission. This increases significantly the transfer speed from about 100ms up to 60ms.
 
 
 
