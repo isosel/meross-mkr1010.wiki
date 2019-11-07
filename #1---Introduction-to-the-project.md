@@ -7,9 +7,10 @@ This project aims to remotely control a connected device through HTTP protocol w
 
     ♦ Microcontroller **MKR Wifi 1010** from Arduino
     ♦ Electrical outlet: "Smart Wi-Fi Plug" MSS210-EU/FR/UK/US from Meross
-    ♦ A wifi connection, access point
+    ♦ A wifi connection, access point, router, ...
     ♦ A smartphone (android/apple) with Meross application
     ♦ A computer with an Android emulator (BlueStacks) in order to install Meross and WireShark
-    ♦ Some electrical component : 4 resistors 10k ohms and 2 push buttons
+    ♦ Some electrical component : 4 resistors 10k ohms, 2 push buttons and a set of wires
+    ♦ A chair, a table, some brain cells and motivation ☺ 
 
 
