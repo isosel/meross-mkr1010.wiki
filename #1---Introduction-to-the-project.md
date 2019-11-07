@@ -69,8 +69,9 @@ In a String format, you have to replace ↵ by \r\n
         Serial.println("Connection failed !");
 
 ### 6th step :
-Make this montage: pin A1 for OFF and pin A2 for ON
+Make this montage: Replace respectively pins A1 and A2 (Arduino UNO) by 0 and 1 (Arduino MKR Wifi 1010).
 ![](https://zupimages.net/up/19/45/vlcz.png)
+![](https://zupimages.net/up/19/45/5rld.png)
 
 ### 7th step :
 Install the Arduino software (IDE) and download all libraries we need : tools -> manage libraries and find WiFiNINA and SPI libraries then click on "install". Once this is done, copy the code from here: https://github.com/isosel/meross-mkr1010/blob/master/code.ino and past it within your sketch, modifies SSID and password of your wifi acess point and serverMSS210 which is something like 192.168.x.xxx, portMSS210 is 80, then click on the upload arrow.
