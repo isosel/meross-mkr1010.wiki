@@ -6,11 +6,13 @@ Important links below :
 
 [#1 Introduction to the project](https://github.com/isosel/meross-mkr1010/wiki/%231---Introduction-to-the-project)
 
-[#2 Breakthroughs and advancements](https://github.com/isosel/meross-mkr1010/wiki/%232-Breakthroughs-and-avancements)
+[#2 How to complete the project from zero](https://github.com/isosel/meross-mkr1010/wiki/%231---Introduction-to-the-project)
 
-[#3 How to pair the Smart Plug MSS210 with the application](https://github.com/isosel/meross-mkr1010/wiki/%233-How-to-pair-the-Smart-Plug-MSS210-with-the-application)
+[#3 Breakthroughs and advancements](https://github.com/isosel/meross-mkr1010/wiki/%233-Breakthroughs-and-avancements)
 
-[#4 Postman Configuration](https://github.com/isosel/meross-mkr1010/wiki/%234-Postman-configuration)
+[#4 How to pair the Smart Plug MSS210 with the application](https://github.com/isosel/meross-mkr1010/wiki/%234-How-to-pair-the-Smart-Plug-MSS210-with-the-application)
+
+[#5 Postman Configuration](https://github.com/isosel/meross-mkr1010/wiki/%235-Postman-configuration)
 
 -------------------------------------------------------------------------
 
