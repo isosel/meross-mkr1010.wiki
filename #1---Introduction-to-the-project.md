@@ -69,7 +69,7 @@ In a String format, you have to replace ↵ by \r\n
         Serial.println("Connection failed !");
 
 ### 6th step :
-Make this montage but you have to replace respectively the pins A1 and A2 (on the Arduino UNO) by 0 and 1 (on the Arduino MKR Wifi 1010).
+Make this montage but you have to replace respectively the pins A0 and A1 (on the Arduino UNO) by 0 and 1 (on the Arduino MKR Wifi 1010).
 
      pinMode(0, INPUT); // Power OFF Button
      pinMode(1, INPUT); // Power ON  Button
