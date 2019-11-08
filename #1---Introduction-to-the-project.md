@@ -14,6 +14,6 @@ This project aims to remotely control a connected device through HTTP protocol w
 
 # Coming soon...
 Improvements : 
-    ♣ Low Power Mode (wifi module)
-    ♣ Auto detect Meross IP (DHCP request)
-    ♣ TBD
+     ♣ Low Power Mode (wifi module)
+     ♣ Auto detect Meross IP (DHCP request)
+     ♣ TBD
