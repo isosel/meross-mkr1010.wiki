@@ -12,4 +12,4 @@ This project aims to remotely control a connected device through HTTP protocol w
     ♦ Some electrical component : 4 resistors 10k ohms, 2 push buttons and a set of wires
     ♦ A chair, a table, some brain cells, motivation and of course, some cups of coffee !!!! 
 
-
+# Coming soon...
