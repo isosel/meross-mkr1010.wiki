@@ -17,3 +17,7 @@ This project aims to remotely control a connected device through HTTP protocol w
      ♣ Low Power Mode (wifi module)
      ♣ Auto detect Meross IP (DHCP request)
      ♣ TBD
+### Youtube video
+In order to show you all the process (meross pairing, wireshark, http request, etc.)
+
+I'll try to make it in english ^^ i'm not fluent but I will try. 
