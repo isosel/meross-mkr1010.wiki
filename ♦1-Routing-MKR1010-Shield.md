@@ -14,6 +14,8 @@ Régis Leruste is actually working on the project named Quiet-Cook, also named S
 
 The e-poignée is part of the SCAO project. It is like a pan handle, but it's mainly a smart connected device able to monitor and manage the temperature within a pot or a pan in order to keep the temperature at a stable level to realize LOW TEMPERATURE COOKING !!
 
+The e-poignée shield or integrated circuit will be routed under Pcbnew (Kicad).
+
 # Why Low Temperature Cooking ?
 
 Low temperature cooking helps to preserve the nutritional quality of the meat and vegetables (vitamins, minerals, etc.).
