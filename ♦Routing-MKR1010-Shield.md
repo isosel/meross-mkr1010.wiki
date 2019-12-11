@@ -16,6 +16,12 @@ The e-poignée is part of the SCAO project. It is like a pan handle, but it's ma
 
 # Why Low Temperature Cooking ?
 
+Low temperature cooking helps to preserve the nutritional quality of the meat and vegetables (vitamins, minerals, etc.).
+
+It preservs the flavor, the color and the mellowness of the food and avoid generation of carcinogenic substances.
+
+What's better ?
+
 # Links
 
 https://github.com/AIREL46/SCAO/wiki
