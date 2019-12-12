@@ -19,3 +19,4 @@ It opens Eeschema to build a schematic of your electronic circuit by using compo
 
 ### 2. symbol editor
 This is a symbol editor. A symbol is like a component with input pins, output pins, etc.
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/symbol-4002.PNG)
