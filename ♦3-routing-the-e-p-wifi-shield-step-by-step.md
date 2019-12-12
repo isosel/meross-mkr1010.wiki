@@ -12,3 +12,8 @@ Close Pcbnew and double click on e-p-wifi.sch
 
 Now click on the icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/asign-footprint-icon.PNG)
 
+Wait for Kicad to load all the libraries. If a error message appears, close it.
+
+Now click on preference then on configure footprint library.
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/chemin-library-remplacer.PNG)
