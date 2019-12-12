@@ -17,3 +17,12 @@ Wait for Kicad to load all the libraries. If a error message appears, close it.
 Now click on preference then on configure footprint library.
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/chemin-library-remplacer.PNG)
+
+Don't change the name of the library but just change the path which is wrong, by the path of the folder where you're working in and click on "OK" then click on "apply, save schematics" and click on "OK".
+
+Now go back to the main menu and click on the Pcbnew icon and download the netlist by cliking on the netlist icon, then click on "update PCB" and close the window then place all components to the black background withing the red cartridge.
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/pcbnew-place-components.PNG) 
+
+
+
