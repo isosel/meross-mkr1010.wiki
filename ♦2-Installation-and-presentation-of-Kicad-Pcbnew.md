@@ -15,8 +15,18 @@ the main menu is displayed below:
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/kicad-interface-1.PNG)
 
 ### 1. Eeschema
-It opens Eeschema to build a schematic of your electronic circuit by using component
+It opens Eeschema to build a schematic of your electronic circuit by using components.
+We will not use this part of Kicad. The electronic circuit is already created, we'll just make the routing part.
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/eeschema-interface.PNG)
+
 ### 2. symbol editor
 This is a symbol editor. A symbol is like a component with input pins, output pins, etc.
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/symbol-4002.PNG)
+
+### 3. Pcbnew
+This is the Kicad internal software that we'll use to route our components.
+I'll introduce you through this software by making the routing process using kicad files available here : 
+https://github.com/AIREL46/SCAO/tree/master/kicad/e-p-wifi-shield
+
+Download all those files and put them inside a folder wherever you want, on your computer. 
+Once it's done you can execute the file named e-p-wifi.pro, it'll launch Kicad
