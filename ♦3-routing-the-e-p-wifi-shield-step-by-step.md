@@ -24,5 +24,6 @@ Now go back to the main menu and click on the Pcbnew icon and download the netli
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/pcbnew-place-components.PNG) 
 
-
+## step 2 : draw edges of the PCB
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/MKR1010-shield-size.png) 
 
