@@ -11,4 +11,11 @@ Once you downloaded "kicad-5.1.5_3-x86_64.exe" file, double click on it and foll
 5. once the installation has ended, a new dialog box opens, click on finish
 
 Now you can execute Kicad by double clicking on its icon on the desktop.
+the main menu is displayed below:
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/kicad-interface-1.PNG)
+
+### 1. Eeschema
+It opens Eeschema to build a schematic of your electronic circuit by using component
+
+### 2. symbol editor
+This is a symbol editor. A symbol is like a component with input pins, output pins, etc.
