@@ -10,3 +10,5 @@ Once you downloaded "kicad-5.1.5_3-x86_64.exe" file, double click on it and foll
 4. a new dialog box opens, you can change the destination installation folder, or keep the default one, click on "install"
 5. once the installation has ended, a new dialog box opens, click on finish
 
+Now you can execute Kicad by double clicking on its icon on the desktop.
+
