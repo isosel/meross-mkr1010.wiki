@@ -1,4 +1,4 @@
-## step 1
+## step 1 : Pcbnew configuration and error fix 
 Launch Kicad project named "e-p-wifi.pro".
 
 Click on the icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/pcbnew-icon.PNG) to create a new pcbnew file and click on yes.
@@ -8,3 +8,7 @@ Click on the icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/
 
 It'll generate some errors because of footprints which are not at the right place.
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/error-netlist.PNG)
+Close Pcbnew and double click on e-p-wifi.sch
+
+Now click on the icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/asign-footprint-icon.PNG)
+
