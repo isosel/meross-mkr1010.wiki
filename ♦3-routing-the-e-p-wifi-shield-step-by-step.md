@@ -30,3 +30,10 @@ Specifications are as follow:
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/MKR1010-shield-size.png) 
 
+The coordinates [0:0], the grill origin, is out of the cartridge. Hence, we take [1:1] as a new grill origin to place shield edges and components regarding specifications above.
+
+Firstly, click on "Edge.cuts" on the layer manager panel at the right. This is the layer you want to draw.
+
+![](The coordinates [0: 0] are outside the cartridge.)
+
+Then click on the icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/draw-line-icon.PNG)
