@@ -48,3 +48,10 @@ You have now selected a segment, then press E to open properties :
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/property-of-the-selected-segment.PNG)
 
+The TOP segment measures 2.7 inches in length, hence, coordinates are then [1:1] for the 1st point and [3,7:1] for the second one.
+
+Repeat this step for each line.
+* left line: ([1:1] [1:4,4])
+* right line ([3,7:1] [3,7:4,4])
+* bottom line ([1:4,4] [3,7:4,4])
+* top line ([1:1] [1:3,7])
