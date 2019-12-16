@@ -36,4 +36,15 @@ Firstly, click on "Edge.cuts" on the layer manager panel at the right. This is t
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/edge-cut-selection.PNG)
 
-Then click on the icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/draw-line-icon.PNG)
+Then click on the icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/draw-line-icon.PNG) and start by drawing the edges of the PCB. You don't need to be accurate. Just draw 4 lines. Click one time, drag your mouse to the right in order to draw a line and double click. Do it 4 times like as follow: 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/4-lines-to-be-parametred.PNG)
+
+Now select a line like this :
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/select-a-line-and-press-E.PNG)
+
+You have now selected a segment, then press E to open properties : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/property-of-the-selected-segment.PNG)
+
