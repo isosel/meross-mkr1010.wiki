@@ -24,7 +24,7 @@ Now go back to the main menu and click on the Pcbnew icon and download the netli
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/pcbnew-place-components.PNG) 
 
-## step 2 : draw edges of the PCB and place components 
+## step 2 : draw edges of the PCB
 
 Specifications are as follow: 
 
@@ -50,8 +50,19 @@ You have now selected a segment, then press E to open properties :
 
 The TOP segment measures 2.7 inches in length, hence, coordinates are then [1:1] for the 1st point and [3,7:1] for the second one.
 
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/segment-placed-1-1-3%2C7-1.PNG)
+
 Repeat this step for each line.
 * left line: ([1:1] [1:4,4])
 * right line ([3,7:1] [3,7:4,4])
 * bottom line ([1:4,4] [3,7:4,4])
 * top line ([1:1] [1:3,7])
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/edge-cut-border-finished.PNG)
+
+## step 3 : draw and place 3 rectangular holes
+
+We need two holes for clamping cables, for the battery and one hole for the digital temperature sensor cable.
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/3-rectangular-holes.PNG)
+
