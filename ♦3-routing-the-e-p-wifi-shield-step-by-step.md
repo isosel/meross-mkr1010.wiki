@@ -34,6 +34,6 @@ The coordinates [0:0], the grill origin, is out of the cartridge. Hence, we take
 
 Firstly, click on "Edge.cuts" on the layer manager panel at the right. This is the layer you want to draw.
 
-![](The coordinates [0: 0] are outside the cartridge.)
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/edge-cut-selection.PNG)
 
 Then click on the icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/draw-line-icon.PNG)
