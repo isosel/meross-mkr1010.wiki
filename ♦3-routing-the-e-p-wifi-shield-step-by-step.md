@@ -66,3 +66,9 @@ We need two holes for clamping cables, for the battery and one hole for the digi
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/3-rectangular-holes.PNG)
 
+For the 1st hole, it measures 0,1 inch in width and 0,4 inches in length. 
+It is located at 0,82 inch from the center of the board horizontally and also located in the center vertically.
+Coordinates are then : 
+* left line: ([3,7/2-0,82-0,4:4,4/2-0,05] [])
+
+
