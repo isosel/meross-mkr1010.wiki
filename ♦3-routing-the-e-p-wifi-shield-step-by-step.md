@@ -98,4 +98,12 @@ Coordinates are then:
 * top line: ([1,3:2,05] [1,8:2,05])
 * bottom line: ([1,3:2,15] [1,8:2,15])    
 
-![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/coordinates-clamp-hole2.png)        
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/coordinates-clamp-hole2.png)   
+
+## step 4: 7 circular holes (or mounting holes)
+We need additional informations regarding the position of mounting holes... We know the location for the hole at the center of the board, its center is located at 0,651 inch from the center of the board horizontally. For other holes, we only know their location regarding the vertical center, one is located at 0.4 inch from the horizontal center and the other one is located at 0,45 inch.
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/additional-info-mkr1010-location-and-holes.png)
+
+
+     
