@@ -105,5 +105,20 @@ We need additional informations regarding the position of mounting holes... We k
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/additional-info-mkr1010-location-and-holes.png)
 
+So let's configure those holes.
+With respect to the specification provided by the suppier "Util'pocket", drilling diameters are in milimeter : 
+* big holes: 3,2 mm = 0,125984 inch
+* small holes: 2,5 mm = 0,0984252 inch
 
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/mounting-hole-locations.PNG)
+
+Holes coordinates:
+* small hole top left : [1+0,225:1+3,4/2-0,4] = *[1,225:2,3]*
+* small hole bot left : *[1,225:3,1]*
+* small hole top right : [3,7-0,225:2,3] = *[3,475:2,3]*
+* small hole bot right : [3,7-0,225:2,3] = *[3,475:3,1]*
+
+* big hole top : [1+2,7/2+0,649:1+3,4/2-0,45] = *[2,999:2,25]*
+* big hole bot : [2,999:2,25+0,9] = *[2,999:3,15]*
+* big hole mid : [1+2,7/2-0,651:1+3,4/2] = *[1,699:2,7]*
      
