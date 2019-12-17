@@ -62,7 +62,7 @@ Repeat this step for each line.
 
 ## step 3 : draw and place 3 rectangular holes
 
-We need two holes for clamping cables, for the battery and one hole for the digital temperature sensor cable.
+We need two holes for cable clamps, to maintain the battery and one hole for the digital temperature sensor cable.
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/3-rectangular-holes.PNG)
 
@@ -75,3 +75,7 @@ Coordinates are then :
 * bottom line : ([1,13:2,75] [1,53:2,75])
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/coordinates-temperature-hole.png)
+
+Now for cable clamps, on the picture we see that its width is similar to the hole for the temperature cable but it is 0,5 inch in length.
+
+  
