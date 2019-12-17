@@ -123,5 +123,5 @@ Holes coordinates:
 * big hole mid : [1+2,7/2-0,651:1+3,4/2] = **[1,699:2,7]**
 
 Ok so let's begin placing the holes.
-Start by clicking on the icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/circle-icon.PNG), then click on the black background within the cartridge and move out the cursor from the center to dra xthe circle and click again to finish the drawing. Select the circle and press E to change coordinates and diameter. You can switch from inch to milimeter by clicking on the icon https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/mm-icon.PNG at the left. Press E again and you can parameter the diameter in milimeter which is more simple.
+Start by clicking on the icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/circle-icon.PNG), then click on the black background within the cartridge and move out the cursor from the center to dra xthe circle and click again to finish the drawing. Select the circle and press E to change coordinates and diameter. You can switch from inch to milimeter by clicking on the icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/mm-icon.PNG) at the left. Press E again and you can parameter the diameter in milimeter which is more simple.
      
