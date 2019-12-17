@@ -134,7 +134,12 @@ It measure 1,7 inch in length and is located at 0,085 inch from left mounting ho
 
 Coordinates: [1+0,225+0,085+0,7:2,7] = [2,01:2,7]
 
-Click on the component and verify if all the component is highlighted, press R until you have the +5v pad at the right.
+Click on the component and verify if all the component is highlighted, press R (R for rotate) until you have the +5v pad at the right.
 Then press E and fill the coordinates.
 You can hide nets (white links) by clicking on the chevelu icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/chevelu-icon.PNG).
-     
+
+You can also rotate and move the text of the component wherever you want but choose it wisely. e.g. like below: 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/mkr1010-placement.PNG)  
+
+    
