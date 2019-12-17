@@ -69,6 +69,9 @@ We need two holes for clamping cables, for the battery and one hole for the digi
 For the 1st hole, it measures 0,1 inch in width and 0,4 inches in length. 
 It is located at 0,82 inch from the center of the board horizontally and also located in the center vertically.
 Coordinates are then : 
-* left line: ([3,7/2-0,82-0,4:4,4/2-0,05] [])
+* left line: ([1+2,7/2-0,82-0,4:1+3,4/2-0,05] [1+2,7/2-0,82-0,4:1+3,4/2+0,05]) = ([1,13:2,65] [1,13:2,75])
+* right line without the -0,4 : ([1,53:2,65] [1,53:2,75])
+* top line : ([1,13:2,65] [1,53:2,65])
+* bottom line : ([1,13:2,75] [1,53:2,75])
 
-
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/coordinates-temperature-hole.png)
