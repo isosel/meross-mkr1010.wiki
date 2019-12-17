@@ -129,6 +129,12 @@ You should have ended like this:
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/hole-location-and-placement-finish.png)
 
 ## step 5: component placement
+We start with the MKR1010 footprint.
+It measure 1,7 inch in length and is located at 0,085 inch from left mounting holes. It is centered vertically.
 
-TBD
+Coordinates: [1+0,225+0,085+0,7:2,7] = [2,01:2,7]
+
+Click on the component and verify if all the component is highlighted, press R until you have the +5v pad at the right.
+Then press E and fill the coordinates.
+You can hide nets (white links) by clicking on the chevelu icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/chevelu-icon.PNG).
      
