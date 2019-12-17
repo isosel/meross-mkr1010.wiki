@@ -78,4 +78,24 @@ Coordinates are then :
 
 Now for cable clamps, on the picture we see that its width is similar to the hole for the temperature cable but it is 0,5 inch in length.
 
-  
+For the hole in the midle of the board, this hole is located in the center of the board horizontally and at 0,55 inch from the center vertically.
+Hence, coordinates are : 
+* left line:  ([1+2,7/2-0,25:1+3,4/2-0,55-0,1] [2,1:1+3,4/2-0,55+0,1]) = ([2,1:2,05] [2,1:2,15])
+* right line: ([2,1+0,5:2,05] [2,6:2,15])
+* top line: ([2,1:2,05] [2,6:2,05])
+* bottom line: ([2,1:2,15] [2,6:2,15])
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/coordinates-clamp-hole1.png)
+
+For the 2nd hole at the left, we can firstly see that both holes are centered with respect to the battery position.
+
+The midle of right hole is located at 0,57 inch from the right side of the battery, this is the same for center of the left hole, it is located at 0,57 inch from the left side of the battery.
+
+Coordinates are then: 
+
+* left line: ([1+2,7/2+0,57-1,94+0,57-0,25:2,05] [1,3:2,15])
+* right line: ([1,3+0,5:2,05] [1,8:2,15])
+* top line: ([1,3:2,05] [1,8:2,05])
+* bottom line: ([1,3:2,15] [1,8:2,15])    
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/coordinates-clamp-hole2.png)        
