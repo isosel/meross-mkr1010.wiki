@@ -128,5 +128,7 @@ Start by clicking on the icon ![](https://github.com/isosel/meross-mkr1010/blob/
 You should have ended like this:
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/hole-location-and-placement-finish.png)
 
+## step 5: component placement
 
+TBD
      
