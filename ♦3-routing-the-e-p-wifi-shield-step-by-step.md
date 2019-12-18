@@ -285,6 +285,23 @@ It is important to set a good width for each track, so it can handle a sufficien
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/00-pcbcalculator-parameters.PNG)
 
+For a track width of 0,35mm, a track can handle more than 2 Amperes which is great and sufficient enough.
+
+But in order to make a difference between standard, +3v3 and battery tracks, we can for exemple take those values: 
+* standard width track : 0,35 mm (2,05 Amp max)
+* +3v3 width track : 0,45 mm (2,46 Amp max)
+* battery width track : 0,7 mm (3,39 Amp max)
+
+To set-up this parameters, click on the icon "mm" ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/mm-icon.PNG) and then click on this icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/pcb-param-icon.PNG), it'll open a new window.
+
+Click on "class..." just under "conception rules" then click on the "+" icon to add some track class.
+
+Set-up all parameters like this: 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-param-CI-class.PNG)
+
+
+
 
 
 
