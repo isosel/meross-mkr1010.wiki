@@ -26,7 +26,7 @@ Now go back to the main menu and click on the Pcbnew icon and download the netli
 
 ## step 2 : draw edges of the PCB
 
-Specifications are as follow: 
+Specifications are as follow: (quotation in inch)
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/MKR1010-shield-size.png) 
 
@@ -255,7 +255,28 @@ Take a look to this picture :
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.994-Eeschema-1.PNG)
 
-You can see for example that 
+You can see for example that R9, R10 and C2 are connected together.
+
+Idem for R8, R12 and C3 or for R7, R13 and C4 or for R6, R18 and C5.
+
+Moreover, they are linked to the MKR1010. Then we can find a place next to the MKR1010 footprint.
+
+On Pcbnew you can also see which components are linked together. Press the key X to draw a copper route and target a pin of a resistor. Don't target the GND pin. Press ESC to cancel. 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.995-link-between-componets.PNG)
+
+You see that when I target a pin of R6, it targets every pins it which are linked to. 
+
+Hence, this is a wise choice to bring them together.
+
+Do this for each component and try to align links.
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-led-resistors.PNG)
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-placement-resistors-sw1-sw2.PNG)
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-placement-resistors-sw1-sw2.PNG)
+
 
 
 
