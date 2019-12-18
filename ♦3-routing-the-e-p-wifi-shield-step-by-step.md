@@ -316,6 +316,15 @@ On Pcbnew :
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-name-battery-link.png)
 
+Battery class tracks : 
+* J1-Pad1
+* J1-Pad2
+* D1-Pad2
+
+Once this is done, you can click on "tracks & Vias" to create some pre-defined dimensions for tracks and Vias.
+Click on "+" and set-up the different dimensions.
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-track-and-vias-dimensions.PNG)
 
  
 
