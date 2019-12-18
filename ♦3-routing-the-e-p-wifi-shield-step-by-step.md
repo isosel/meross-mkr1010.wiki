@@ -275,7 +275,7 @@ Do this for each component and try to align links.
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-placement-resistors-sw1-sw2.PNG)
 
-![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-placement-resistors-sw1-sw2.PNG)
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-placement-finit.PNG)
 
 
 
