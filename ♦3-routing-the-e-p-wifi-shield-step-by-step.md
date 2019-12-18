@@ -300,7 +300,24 @@ Set-up all parameters like this:
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-param-CI-class.PNG)
 
+Now for each track, we have to asign a class.
 
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-asign-class-to-tracks.PNG)
+
+For +3V3 and GND tracks you can asign the class "+3v3"
+
+For battery tracks which are not linked to a resistor, we have to asign the class "battery".
+
+To find those tracks, we can go back to the Eeschema schematic.
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-asign-battery.PNG)
+
+On Pcbnew : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-name-battery-link.png)
+
+
+ 
 
 
 
