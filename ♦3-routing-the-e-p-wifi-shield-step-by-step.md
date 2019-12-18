@@ -167,12 +167,28 @@ For example, the temperature sensor :
 We can see that it is located at 0,7 inch from the center vertically and its left side located at 0,4+0,8 inch from the center horizontally.
 
 We need to measure width and length of the component. For that, select the layer eco2 and click on the measure icon:
+
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.5quote-icon.png)
 
 Now drag the cursor on the corner of the component like this:
+
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.6.find-the-sign.PNG)
 
 Click if you see the white cross appearing and drag the cursor to the opposite side of the component.
 
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.8.quote.png)
+
 If you don't find the white cross, you can change the grid resolution. Right click and click on "grid" then select a lower resolution. 
+
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.4.png)
+
+Temperature Sensor quote : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.9.quote-temp-sensor-made.PNG)
+
+
+
+
+
+
+
