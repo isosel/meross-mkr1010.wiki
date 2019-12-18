@@ -216,6 +216,13 @@ Click at the center of the pad GND and drag the cursor up to the border of the c
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.99.piedcoulisse-mesure-temp-sensor.PNG)
 
+By zooming we can see that the distance between the center of the GND pad and the border of the component is about 1,8 mm exactly = 0,0708661 inch precisely 
+
+To be honest... you don't need to be that accurate... you can take X = 1,7 and Y = 3,4 inch for the temp sensor...
+
+Then take the component called Masse T1 and drag it next to the temperature sensor, choose your Own X but keep Y = 3,4 inch, it'll be enough.
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.991.masseT1-and-temp-sensor-placed.PNG)
 
 
 
