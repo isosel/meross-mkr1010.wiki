@@ -238,6 +238,20 @@ Continues for other components :
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.993-BP-switch-placement.PNG)
 
+Screw terminals placement next to the battery (borniers à vis) : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.993-borniers-placement.png)
+
+Ok now it's time to find a good place for resistors and capacitors !
+
+If you look at the Eeschema schematic, you have a preview to see which component are linked together. 
+
+Take a look to this picture : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.994-Eeschema-1.PNG)
+
+You can see for example that 
+
 
 
 
