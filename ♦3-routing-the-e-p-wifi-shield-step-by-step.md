@@ -186,6 +186,20 @@ Temperature Sensor quote :
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.9.quote-temp-sensor-made.PNG)
 
+To place the sensor, we know that T1 pins have to be at the left, T1 corresponds to pins 4, 5 and 6.
+
+You can rotate the component to have the pin 6 at the left.
+
+If you select the component and press E, try to fill coordinates with X = 1 and Y = 1. Let's see what happens : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.91.temp-sensor-corner.PNG)
+
+The midle of the GND pad is the origin of the component. We need to measure the distance between the center of the GND pad and the right or left side of the component to place it correctly and to calculate compliant coordinates hirizontally.
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.92.temp-sensor-measure.PNG)
+
+Now we can calculate coordinates : 
+* X = 
 
 
 
