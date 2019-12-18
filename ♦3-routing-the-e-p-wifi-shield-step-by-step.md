@@ -143,3 +143,36 @@ You can also rotate and move the text of the component wherever you want but cho
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/mkr1010-placement.PNG)  
 
     
+To be compliant with the schematic available at STEP 2, we gonna firstly place following components : 
+* LEDs
+* push button
+* borniers 
+* switchs
+* temperature sensor
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1st-component-to-place-bornier-led-switch-sensor.PNG)
+
+If you don't find a component on Pcbnew you can open the Eeschema file. Go on the main menu and opens e-p-wifi.sch
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.1.PNG)
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.2.PNG)
+
+When you're here, you can click on components surrounded in red, it will select and highlight the component on Pcbnew.
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.3.png)
+
+Now you try to place each component by yourself to be compliantt with the schematic STEP 2.
+
+For example, the temperature sensor : 
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.7.temp-sensor-placement.png)
+We can see that it is located at 0,7 inch from the center vertically and its left side located at 0,4+0,8 inch from the center horizontally.
+
+We need to measure width and length of the component. For that, select the layer eco2 and click on the measure icon:
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.5quote-icon.png)
+
+Now drag the cursor on the corner of the component like this:
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.6.find-the-sign.PNG)
+
+Click if you see the white cross appearing and drag the cursor to the opposite side of the component.
+
+If you don't find the white cross, you can change the grid resolution. Right click and click on "grid" then select a lower resolution. 
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.4.png)
