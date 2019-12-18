@@ -198,6 +198,13 @@ The midle of the GND pad is the origin of the component. We need to measure the 
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.92.temp-sensor-measure.PNG)
 
+======================================
+================ STOP ================
+======================================
+We made an error !! If you want to measure the dimensions of a component, you must deactivate the screen printing layer "F.Silk" to reveal the manufacturing layer "F.fab". Then just uncheck the box next to "F.Silk".
+
+
+
 Now we can calculate coordinates : 
 * X = 
 
