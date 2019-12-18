@@ -224,9 +224,19 @@ Then take the component called Masse T1 and drag it next to the temperature sens
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.991.masseT1-and-temp-sensor-placed.PNG)
 
+Now let's place other components :
 
+For LEDs place them in this order : D1 (verte bat), D2 (Verte), D5 (jaune), D4 (rouge), D3 (bleue).
 
+https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.992.LEDs.PNG
 
+Ajust X and Y to have a equal distance between LEDs.
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.992.LEDs2.PNG)
+
+Continues for other components : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.993-BP-switch-placement.PNG)
 
 
 
