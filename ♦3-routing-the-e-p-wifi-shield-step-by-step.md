@@ -64,6 +64,8 @@ Repeat this step for each line.
 
 We need two holes for cable clamps, to maintain the battery and one hole for the digital temperature sensor cable.
 
+Quotation in Inch
+
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/3-rectangular-holes.PNG)
 
 For the 1st hole, it measures 0,1 inch in width and 0,4 inches in length. 
@@ -101,6 +103,7 @@ Coordinates are then:
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/coordinates-clamp-hole2.png)   
 
 ## step 4: 7 circular holes (or mounting holes)
+
 We need additional informations regarding the position of mounting holes... We know the location for the hole at the center of the board, its center is located at 0,651 inch from the center of the board horizontally. For other holes, we only know their location regarding the vertical center, one is located at 0.4 inch from the horizontal center and the other one is located at 0,45 inch.
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/additional-info-mkr1010-location-and-holes.png)
@@ -109,6 +112,8 @@ So let's configure those holes.
 With respect to the specification provided by the suppier "Util'pocket", drilling diameters are in milimeter : 
 * big holes: 3,2 mm = 0,125984 inch
 * small holes: 2,5 mm = 0,0984252 inch
+
+Followinng quotations are in inch : 
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/mounting-hole-locations.PNG)
 
@@ -162,7 +167,7 @@ When you're here, you can click on components surrounded in red, it will select 
 
 Now you try to place each component by yourself to be compliantt with the schematic STEP 2.
 
-For example, the temperature sensor : 
+For example, the temperature sensor : (quotation in inch)
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.7.temp-sensor-placement.png)
 We can see that it is located at 0,7 inch from the center vertically and its left side located at 0,4+0,8 inch from the center horizontally.
 
