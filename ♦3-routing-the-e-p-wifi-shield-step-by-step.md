@@ -200,17 +200,24 @@ The midle of the GND pad is the origin of the component. We need to measure the 
 
 ### STOPPPPPPP WE MADE A MISTAKE !!!!! 
 
-Yes i just realized that we made a big mistake !! If you want to measure the dimensions of a component, you must deactivate the screen printing layer "F.Silk" to reveal the manufacturing layer "F.fab". Then just uncheck the box next to "F.Silk".
+Yes i just realized that we made a big mistake !! If you want to measure the dimensions of a component, you have to measure the layer called "F.CrtYd" which is the layer that defines the occupation area of the footprint. You can see this layer for each component excepted for the MKR1010 footprint.
 
-For the MKR1010 footprint, this is different because there is no manufacturing layer. Measures have been taken on the screen printing layer.
+We need to make additional measure : 
 
-![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.93.temp-sensor-measure-manufacturer-layer.PNG)
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.97.measure-layer-F.CrtYd.PNG)
 
-Now we can calculate coordinates : 
-* X = 1 + 2,7/2 - 0,4 - 0,8 + 0,55 = 1,7
-* Y = 1 + 3,4/2 + 0,7 = 3,4
+But now we need to mesure exactly the good distance between the center of the pin 1 GND and the right side and the left side of the occupation area layer.
 
-![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.94.temp-sensor-positioned.PNG)
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.98.measure-layer-F.CrtYd-fail.PNG)
+
+Hmmmmmmmm, after several attempts, you discover that it is very difficult isn't it? Even by changing the resolution, even by going from inch to millimeter, even by zooming... You can then use the caliper to gain precision. https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/pied-a-coulisse-icon.PNG
+
+Click at the center of the pad GND and drag the cursor up to the border of the component : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/1.99.piedcoulisse-mesure-temp-sensor.PNG)
+
+
+
 
 
 
