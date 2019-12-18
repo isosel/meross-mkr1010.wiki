@@ -277,7 +277,7 @@ Do this for each component and try to align links.
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-placement-finit.PNG)
 
-## STEP 6 : Component routing ! 
+## STEP 6 : set-up Component routing ! 
 
 Before starting to route the components, we need to set-up the size of "Vias" and the width of tracks to be compliant with the supplier Util'Pocket. They want a minimum track width of 0.35 mm and a minimum spacing between each track of 0.35 mm to prevent the copper from coming off.
 
@@ -322,11 +322,16 @@ Battery class tracks :
 * D1-Pad2
 
 Once this is done, you can click on "tracks & Vias" to create some pre-defined dimensions for tracks and Vias.
-Click on "+" and set-up the different dimensions.
+Click on "+" and set-up the different dimensions then click on "ok".
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-track-and-vias-dimensions.PNG)
 
- 
+Last fix to do : change the SW3 footprint !
+
+
+
+## STEP 7 : LET'S GO ROUTING COMPONENTS !!
+To route components together, you can click on the icon 
 
 
 
