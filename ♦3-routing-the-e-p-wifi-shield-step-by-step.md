@@ -281,7 +281,7 @@ Do this for each component and try to align links.
 
 Before starting to route the components, we need to set-up the size of "Vias" and the width of tracks to be compliant with the supplier Util'Pocket. They want a minimum track width of 0.35 mm and a minimum spacing between each track of 0.35 mm to prevent the copper from coming off.
 
-It is important to set a good width for each track, so it can handle a sufficient current. Kicad embed a tool to calculate the maximal current a track can handle. Return on the main menu and click on the icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/00-pcbcalculator-parameters.PNG).
+It is important to set a good width for each track, so it can handle a sufficient current. Kicad embed a tool to calculate the maximal current a track can handle. Return on the main menu and click on the icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/pcbcalculator-icon.PNG).
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/00-pcbcalculator-parameters.PNG)
 
