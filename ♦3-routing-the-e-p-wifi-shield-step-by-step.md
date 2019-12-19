@@ -357,16 +357,63 @@ An other way to cross a track is to place a Via. When you're drawing a track, yo
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0.0-via-to-cross-tracks.PNG)
 
+Now we can start routing components. We can start with those components which are stuck together : 
 
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaaa-routage-leds.PNG)
 
+For resistors and capacitors next to the MKR1010 module, we will make a rotation, if you try to select them all, it'll select the MKR1010 to but you don't want that so, select the MKR1010 1st and click on the key "L" to lock this component. If you try to move it, a dialog box will pop to ask you if you want move this component.
 
+Now select the resistors and capacitors, right click, selection, selection filters : 
 
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaaa-lock-selection-filter.PNG)
 
+A new windows will appear, uncheck "include locked footprint" and click "ok". It will select just the components you want. 
 
+Now press the key "R" 2 time to make a rotation of 180°.
 
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaaa-resistorscapa.PNG)
 
+You can see that there is crossing white lines. We want to avoid that. Let's change resistor/capa order as follow:
 
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaaa-resistorscapa2.PNG)
 
+Much better.
+
+Now let's route +3v3 and battery tracks.
+
+By the way, you can ajust track position by pressing the key D when your cursor is on a track.
+
+The result should look like this : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaaa-update-of-the-pcb-with-3v3-battery-tracks.PNG)
+
+and after some work : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaaa-update-pcb2.PNG)
+
+If you don't find pad to route, click on the chevelu icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/icon/chevelu-icon.PNG)
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaaa-chevelu.PNG)
+
+Almost of all white lines link GND pad. Ok, so we will setup a GROUND PLAN. This a layer of copper that will link all GND together. To do this select this icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/icon/add-fill-area-icon.PNG)
+
+Select the layer F.Cu
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaaa-copper-layer-above.PNG)
+
+And click at the top left of the pcb to surround it, a new window opens : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaaa-property-aear-copper-plan.PNG)
+
+Select GND and click on OK. Now try to surround the PCB like this : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaaa-surround-pcb-gnd-plan.PNG)
+
+When it's done, it should look like this : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaaa-gnd-plan-made.PNG)
+
+It remains about 3 white links for me which means that all GND pad are linked together. Sometime a single GROUND PLAN (copper of layer) is not sufficient because of a lot of crossing track which can surround a layer of copper. So you need to remake an other GROUND plan but for the layer below the PCB. 
 
 
 
