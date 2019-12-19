@@ -30,6 +30,25 @@ Everything was done to make the project as understandable as possible for beginn
 
 With complete guides, step by step, any users can make the project. 
 
+# How to download files on github ?
+
+Download turtoiseSVN here : https://tortoisesvn.net/downloads.html
+Install it.
+
+Copy the link of the github folder you want to copy : https://github.com/AIREL46/SCAO/tree/master/kicad/e-p-wifi-shield
+
+replace tree/master by trunk : https://github.com/AIREL46/SCAO/tree/trunk/e-p-wifi-shield
+
+copy this path 
+
+on your computer, create a new folder and name it as you want.
+
+Right click on it and click on "torsoiseSVN/export"
+
+Past the path within the field "URL of repository" and click ok.
+
+Done
+
 # Links
 
 https://github.com/AIREL46/SCAO/wiki
