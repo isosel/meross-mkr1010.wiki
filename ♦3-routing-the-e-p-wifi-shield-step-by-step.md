@@ -522,6 +522,37 @@ Press Alt + " and See :
 
 Awesome, this is the final result ! You made it, congratulation ! 
 
+## STEP 10 : gerber files 
+If you have passed all those step, congratulation. Now you have to generate gerber files. Those files will be used by supplier to produce your PCB. 
+
+On Pcbnew, click here : ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/icon/gerber-icon.PNG)
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaaj-tracer.PNG)
+
+Check all layers you can see on this picture and F.Fab and uncheck "plot values..." we don't need it, we have a bill of materials. For each reference, we have a value within the BOM (bill of materials). 
+
+The bill of material can be generated within Eeschema. Just click here : ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/icon/bom-icon.PNG)
+
+A window opens : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaat-bom-param.PNG)
+
+Click on "bom_sorted_by_ref" and click on generate, close. You can open the file named "e-p-wifi.xml" within your project folder with the software Microsoft Excel or OpenOffice Calc. 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaat-bom-excel.PNG)
+
+Well now, to generate gerber files, click on "create drilling files", within the field "output folder", type gerber_file\ or click on the folder icon and create a new folder named gerber_file. 
+
+Once it's done, click on "create drilling plan", "create drilling files" and "create rapport file", close and lick on "draw". Then close again.
+
+If you want a 3d modele of your PCB, you can export a .step file by clicking on Files/export/STEP... 
+
+Click on "export", fait few seconds and close when it's finished.
+
+We have finished.
+
+
+
 
 
 
