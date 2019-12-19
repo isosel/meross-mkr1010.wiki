@@ -549,28 +549,6 @@ If you want a 3d modele of your PCB, you can export a .step file by clicking on 
 
 Click on "export", fait few seconds and close when it's finished.
 
-We have finished.
+We have finished. Now you can put the gerber file into a .rar or .zip document and send it to a supplier which accept gerber files. 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+For us, Util'pocket just want Kicad native files.
