@@ -358,9 +358,8 @@ An other way to cross a track is to place a Via. When you're drawing a track, yo
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0.0-via-to-cross-tracks.PNG)
 
 
-# image test
 
-![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/image-test.PNG)
+
 
 
 
