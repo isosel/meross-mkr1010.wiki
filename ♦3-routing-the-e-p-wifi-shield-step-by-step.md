@@ -413,7 +413,130 @@ When it's done, it should look like this :
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaaa-gnd-plan-made.PNG)
 
-It remains about 3 white links for me which means that all GND pad are linked together. Sometime a single GROUND PLAN (copper of layer) is not sufficient because of a lot of crossing track which can surround a layer of copper. So you need to remake an other GROUND plan but for the layer below the PCB. 
+It remains about 3 white links for me which means that all GND pad are linked together. Sometime a single GROUND PLAN (copper layer) is not sufficient because of a lot of crossing track which can surround a layer of copper. So you need to remake an other Ground plan but for the layer below the PCB.
+
+When you have finished the routing process, it should look like this : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaab-pcb-finished.PNG)
+
+Now it's time to execute the DRC ! It will find errors like not connected pins. Click on this icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/icon/DRC-icon.PNG)
+
+This window will open : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaab-DRC-ok.PNG)
+
+Click on execute DRC and if everything is OK, you should not have issues appearing on the window. It should look like the window above. Once the DRC have finished, you can click on "close".
+
+Congratulation ! You passed well the STEP 7 ! 
+
+## STEP 8 : Add text on the copper layer and a logo on the screen printing layer
+
+To add a text on the copper layer, selects the layer F.Cu and click on the icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/icon/text-icon.PNG) and the following window will open : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaab-text-parameters.PNG)
+
+You can ajust the position and the size of the text as you want. 
+
+Result : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaab-text-result.PNG)
+
+When you have a ground plan, press the key "B" each time you want to make a modification on the copper layer F.Cu. 
+
+We still did not talk about the 3D visualizer, click on "display" then "3D visualizer". 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaab-3d-visu.PNG)
+
+Result : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaac-3d-visu.PNG)
+
+Awesome but.. Hmmm... some weird things have appeared, the MKR1010 3D model doesn't seem to be correctly parametred... and we don't see the copper layer text... 
+
+Ok firstly, close this window and press the key "B" on Pcbnew. It will actualize the ground plan with respect of the copper layer text. See the result : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaac-3d-visu-text.PNG)
+
+Now it remains the 3d model failure of the MKR1010... but we will fix it later.
+
+Let's continue by adding a logo on the screen printing layer F.Silk. (also called silkscreen layer)
+
+Go on the main menu of kicad and Click on this icon : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaad-bitmap-icon.PNG)
+
+This window opens : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaad-bitmap-window.PNG)
+
+Click on "upload image/picture" at the right and choose what you want. 
+
+Change the resolution from 120 to a higher value to reduce the size of the logo under 10mm close to 5mm.
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaae-bitmap-parameter.PNG)
+
+Check "Pcbnew" and "Silkscreen top" and click on "export" and save the logo wherever you want on your project file.
+
+Now on Pcbnew, click on this icon : https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/icon/add-footprint-icon.PNG and click within the black cartridge where you want to drop your logo. A window opens : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaae-search-logo.PNG)
+
+Search for "logo", select yours and click "ok".
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaaf-logo-droped.PNG)
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaaf-logo-visu-3d.PNG)
+
+Well done, you have finished the STEP 8 ! 
+
+## STEP 9 : fix 3d model of the MKR1010
+
+Select the MKR1010, press the key "E" and click on "3d parameter". 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaaf-mkr1010-3d.PNG)
+
+click on the trash icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/icon/trash-icon.PNG) to delete the actual 3d model associated to the footprint.
+
+Click on ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/icon/folder-icon.PNG) and search for the good 3d model.
+
+go here ...\KiCad\share\kicad\modules\packages3d\Connector_PinSocket_2.54mm.3dshapes (where you installed kicad)
+
+and select "PinSocket_1x14_P2.54mm_Vertical.wrl" or the .step one 
+
+Do it a 2nd time because you need two of it.
+
+For each mode, try to modify/ajust coordinates.
+
+X = +/- 10,15 mm
+Y = 16,5 mm
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/eeeg-pinheader-position.PNG)
+
+Click ok.
+
+Press Alt + " and See :
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaah-key-3-keyboard.PNG) 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/aaai-3d-visu-final.PNG)
+
+Awesome, this is the final result ! You made it, congratulation ! 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
