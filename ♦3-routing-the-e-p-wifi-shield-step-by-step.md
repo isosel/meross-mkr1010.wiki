@@ -326,12 +326,38 @@ Click on "+" and set-up the different dimensions then click on "ok".
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-track-and-vias-dimensions.PNG)
 
-Last fix to do : change the SW3 footprint !
+Last fix to do : change the SW3 footprint ! This one is incorrect but do not panic, just select it, press E then click on "edit footprint", a new window will open. 
 
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/00000001-sw3-edit-footprint.PNG)
 
+What is wrong ? The pad number. 
+
+Click on the pad number 1, it have to be highlighted like this : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-pad-highlighted.PNG)
+
+Press E and change the pad number from 1 to 2 like this :  
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-pad-number-changed.PNG)
+
+Click OK, save and quit the footprint editor.
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-footprint-edited.PNG)
 
 ## STEP 7 : LET'S GO ROUTING COMPONENTS !!
-To route components together, you can click on the icon 
+To route components together, you can click on the icon ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/icon/route-icon.PNG) then try to click on a pad to start drawing a track.
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-route-highlight-pad.PNG)
+
+In case you need to cross a track with an other track because you don't have the choice, you can draw on the 2nd copper layer by pressing the key **V**. 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-track-above-below.PNG)
+
+An other way to cross a track is to place a Via. When you're drawing a track, you can press V to display a Via, you can click to place it and it will automatically change the layer.
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-via-to-cross-track.PNG)
+
+
 
 
 
