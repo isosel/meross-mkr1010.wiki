@@ -324,7 +324,7 @@ Battery class tracks :
 Once this is done, you can click on "tracks & Vias" to create some pre-defined dimensions for tracks and Vias.
 Click on "+" and set-up the different dimensions then click on "ok".
 
-![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-track-and-vias-dimensions.PNG)
+
 
 Last fix to do : change the SW3 footprint ! This one is incorrect but do not panic, just select it, press E then click on "edit footprint", a new window will open. 
 
@@ -356,6 +356,14 @@ In case you need to cross a track with an other track because you don't have the
 An other way to cross a track is to place a Via. When you're drawing a track, you can press V to display a Via, you can click to place it and it will automatically change the layer.
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0.0-via-to-cross-tracks.PNG)
+
+
+# image test
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/image-test.PNG)
+
+
+
 
 
 
