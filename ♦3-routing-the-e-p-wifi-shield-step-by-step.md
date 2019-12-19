@@ -355,7 +355,9 @@ In case you need to cross a track with an other track because you don't have the
 
 An other way to cross a track is to place a Via. When you're drawing a track, you can press V to display a Via, you can click to place it and it will automatically change the layer.
 
-![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-via-to-cross-track.PNG)
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0.0-via-to-cross-tracks.PNG)
+
+
 
 
 
