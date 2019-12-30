@@ -8,11 +8,19 @@ A3C Presqu'île is an association founded by Régis Leruste in 2019.
 
 This association wants to revisit the culinary concept by using modern technologies in order to cook gourmet dishes with low temperature based cooking techniques.
 
-Régis Leruste is actually working on the culinary concept named Quiet-Cook, also named SCI "Système de Cuisson Intelligent" (smart cooking system), since 2007.
+Régis Leruste is actually working on the culinary concept named Quiet-Cook. This culinary concept is embodied in a Culinary Cooking System which uses IT resources. Its name and the IT resources implemented change over time:
+
+* SCAO : Système de Cuisson Assisté par Ordinateur (Computer Assisted Cooking System)for prototypes 1 and 2, the computer is the heart of the system
+* SCI : Système de Cuisson Intelligent (Intelligent/Smart Cooking System) for prototype n ° 3, the microcontroller replaces the computer.
+
+More details here : 
+
+* https://fablabo.net/wiki/Quiet_cook#Pr.C3.A9sentation_du_concept_culinaire_Quiet_cook
+* https://fablabo.net/wiki/SCAO#Evolution_des_syst.C3.A8mes_de_cuisson_culinaire
 
 # E-poignée
 
-The e-poignée is part of the SCI culinary concept. It is like a pan handle, but it's mainly a smart connected device able to monitor and manage the temperature within a pot or a pan in order to keep the temperature at a stable level to realize LOW TEMPERATURE COOKING !!
+The e-poignée is part of the prototype number 3 (SCI) concept. It is like a pan lid, but it's mainly a smart connected device able to monitor and manage the temperature within a pot or a pan in order to keep the temperature at a stable level to realize LOW TEMPERATURE COOKING !! Much more detailed and explained over fablabo links above.
 
 The e-poignée shield or integrated circuit will be routed under Pcbnew (Kicad).
 
