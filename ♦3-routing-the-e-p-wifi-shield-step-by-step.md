@@ -349,7 +349,11 @@ To route components together, you can click on the icon ![](https://github.com/i
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-route-highlight-pad.PNG)
 
-In case you need to cross a track with an other track because you don't have the choice, you can draw on the 2nd copper layer by pressing the key **V**. 
+The PCB we're routing is made of two copper layers : one above, one under. Then in case you cannot draw a track between two component because of the number of existing tracks, you can switch between the layer F.Cu (above) and the layer B.Cu (under) depending your needs by pressing the key **V**.
+
+Same for components, if you select one, you can drop it under the board by pressing the key **F** if too much component on the face have been placed. Usefull for CMS component but not for Through-hole components as it is for our PCB. 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/baaa-press-F.PNG)
 
 ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/0-track-above-below.PNG)
 
