@@ -556,3 +556,31 @@ Click on "export", fait few seconds and close when it's finished.
 We have finished. Now you can put the gerber file into a .rar or .zip document and send it to a supplier which accept gerber files. 
 
 For us, Util'pocket just want Kicad native files.
+
+## STEP 11 : Non-plated Through Hole Pads
+
+If you look at the kicad documencation here : https://docs.kicad-pcb.org/5.1.5/en/pcbnew/pcbnew.pdf
+
+"13.8.2.3 Non-plated Through Hole Pads
+
+Pads can be defined as Non-Plated Through Hole pads (NPTH pads).
+
+These pads must be defined on one or all copper layers (obviously, the hole exists on all copper layers).
+
+This requirement allows you to define specific clearance parameters ( for instance clearance for a screw).
+
+When the pad hole size is the same as the pad size, for a round or oval pad, this pad is NOT plotted on copper layers
+in GERBER files.
+
+These pads are used for mechanical purposes, therefore no pad name or net name is allowed. A connection to a net is
+not possible."
+
+To define a pad as "Non-plated", rick click on a pad and modify parameters as follow : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/faaa-pad-non-metallised.PNG)
+
+See the difference : 
+
+![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/faaa-difference-de-pad-pcbnew.PNG) ![](https://github.com/isosel/meross-mkr1010/blob/master/docs/e-p-wifi/images/photo%20routage/faaa-difference-de-pad-3d.PNG)
+
+
